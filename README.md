@@ -1,6 +1,6 @@
 # North American Bird Finder
 
-A new Flutter project.
+A Flutter project developed for my final semester at Franklin University.
 
 ## Getting Started
 
